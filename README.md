@@ -3,7 +3,8 @@
 **Universidad Tecnológica de Panamá**  
 **Facultad de Ingeniería de Sistemas Computacionales**  
 **Materia:** Desarrollo Web VII  
-**Tema:** Resolviendo problemas con estructuras de decisión y repetición en PHP  
+**Tema:** CRUD - API Fetch y MySQL –
+(Guardar, Editar, Buscar) 
 
 ---
 
@@ -52,6 +53,13 @@ Proyecto de ejemplo CRUD con PHP, MySQL, Bootstrap y Fetch API.
 
 - La aplicación usa `registrar.php` como punto de entrada único para todas las acciones.
 
+## Ejemplos
+
+![alt text](image-2.png)
+![alt text](image-1.png)
+![alt text](image-3.png)
+![alt text](image-5.png)
+![alt text](image-4.png)
 
 ---
 Este laboratorio ha sido desarrollado por el estudiante de la Universidad Tecnológica de Panamá:
